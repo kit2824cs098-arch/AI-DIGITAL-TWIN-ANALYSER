@@ -1,0 +1,7 @@
+{
+  "scenario": "I want to cut out social media",
+  "userProfile": { "aiPersona": "Elite Coach" },
+  "activitiesContext": [
+    { "category": "Work", "duration": 4, "intensity": 8 }
+  ]
+}
